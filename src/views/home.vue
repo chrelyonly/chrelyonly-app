@@ -22,7 +22,7 @@ const projects = ref([
     category: 'PC',
     description: 'net10开发的代理工具(莓莓定制版)',
     tech: ['proxy',"pc"],
-    downloadUrl: '#',
+    downloadUrl: 'https://www.chrelyonly.cn/app/chrelyonly-xray-win.rar',
     githubUrl: '#',
     version: 'v1.0.0'
   },
@@ -32,7 +32,7 @@ const projects = ref([
     category: 'android',
     description: '基于 Jetpack Compose 开发的代理工具(莓莓定制版)',
     tech: ['proxy',"android"],
-    downloadUrl: '#',
+    downloadUrl: 'https://www.chrelyonly.cn/app/chrelyonly-xray-android.apk',
     githubUrl: '#',
     version: 'v1.0.0'
   },
