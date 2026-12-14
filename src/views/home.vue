@@ -24,67 +24,7 @@ const projects = ref([
     tech: ['proxy',"pc"],
     downloadUrl: 'https://www.chrelyonly.cn/app/chrelyonly-xray-win.rar',
     githubUrl: '#',
-    version: 'v1.0.0'
-  },
-  {
-    title: '莓莓修仙版android(红尘炼心)',
-    name: 'chrelyonly_xray_android',
-    category: 'android',
-    description: '基于 Jetpack Compose 开发的代理工具(莓莓定制版)',
-    tech: ['proxy',"android"],
-    downloadUrl: 'https://www.chrelyonly.cn/app/chrelyonly-xray-android.apk',
-    githubUrl: '#',
-    version: 'v1.0.0'
-  },
-  {
-    title: '青少年修仙版',
-    name: 'chrelyonly_xray_android',
-    category: 'android',
-    description: '基于 Jetpack Compose 开发的代理工具(莓莓定制版)',
-    tech: ['proxy',"android"],
-    downloadUrl: '#',
-    githubUrl: '#',
-    version: 'v1.0.0'
-  },
-  {
-    title: 'FRP莓莓定制版android',
-    name: 'frp_android',
-    category: 'android',
-    description: '基于 Jetpack Compose 开发的FRP工具(莓莓定制版)',
-    tech: ["android"],
-    downloadUrl: '#',
-    githubUrl: '#',
-    version: 'v1.0.0'
-  },
-  {
-    title: 'FRP莓莓定制版android',
-    name: 'frp_android',
-    category: 'android',
-    description: '基于 Jetpack Compose 开发的FRP工具(莓莓定制版)',
-    tech: ["android"],
-    downloadUrl: '#',
-    githubUrl: '#',
-    version: 'v1.0.0'
-  },
-  {
-    title: 'Android 音乐播放器(莓莓音乐开心版)',
-    name: 'chrelyonly_music_android',
-    category: '移动端',
-    description: '基于 Jetpack Compose 与 Media3 ExoPlayer 开发的本地/流媒体音乐播放器，支持桌面悬浮歌词、沉浸式 UI 及高性能解码。',
-    tech: ['Android', 'Jetpack Compose', 'Kotlin', 'Media3'],
-    downloadUrl: '#',
-    githubUrl: '#',
-    version: 'v1.0.0'
-  },
-  {
-    title: 'Android 储存(莓莓储存开心版)',
-    name: 'chrelyonly_object_android',
-    category: '移动端',
-    description: '基于 Jetpack Compose 开发的储存桶',
-    tech: ['Android', 'Jetpack Compose', 'Kotlin', 'Media3'],
-    downloadUrl: '#',
-    githubUrl: '#',
-    version: 'v1.0.0'
+    version: ''
   },
 ])
 
