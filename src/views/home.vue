@@ -23,8 +23,18 @@ const projects = ref([
     description: 'net10开发的代理工具(莓莓定制版)',
     tech: ['proxy',"pc"],
     downloadUrl: 'https://www.chrelyonly.cn/app/chrelyonly-xray-win.rar',
+    githubUrl: 'https://github.com/chrelyonly/chrelyonly-xray-win',
+    version: '以软件提示的为主'
+  },
+  {
+    title: '安卓软件商店',
+    name: 'strawberry-store',
+    category: 'android',
+    description: '原生安卓开发的应用商店',
+    tech: ['proxy',"pc"],
+    downloadUrl: 'https://www.chrelyonly.cn/app/chrelyonly-store.apk',
     githubUrl: '#',
-    version: ''
+    version: '以软件提示的为主'
   },
 ])
 
